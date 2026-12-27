@@ -1,0 +1,354 @@
+{
+  "domain": "Syndrome",
+  "folder_name": "Syn2_0001_肺系病证__传变_气阴两虚证_N1446",
+  "dimension": "脏腑定位×传变靶证",
+  "draft_title": "基于中医证候演化网络与计量学的【肺系病证—传变_气阴两虚证】类1446个证候辨治规律横向统计综述",
+  "sample_size_N": 1446,
+  "top_core_symptoms": [
+    {
+      "symptom": "潮热盗汗",
+      "freq": 194,
+      "pct": 13.4
+    },
+    {
+      "symptom": "五心烦热",
+      "freq": 177,
+      "pct": 12.2
+    },
+    {
+      "symptom": "口干咽燥",
+      "freq": 151,
+      "pct": 10.4
+    },
+    {
+      "symptom": "五心烦热，潮热盗汗",
+      "freq": 89,
+      "pct": 6.2
+    },
+    {
+      "symptom": "干咳少痰或痰中带血",
+      "freq": 82,
+      "pct": 5.7
+    },
+    {
+      "symptom": "神疲乏力",
+      "freq": 78,
+      "pct": 5.4
+    },
+    {
+      "symptom": "口干咽燥，渴喜冷饮",
+      "freq": 67,
+      "pct": 4.6
+    },
+    {
+      "symptom": "干咳无痰或痰少而黏",
+      "freq": 65,
+      "pct": 4.5
+    },
+    {
+      "symptom": "潮热盗汗，五心烦热",
+      "freq": 65,
+      "pct": 4.5
+    },
+    {
+      "symptom": "形体消瘦",
+      "freq": 64,
+      "pct": 4.4
+    },
+    {
+      "symptom": "神疲乏力，少气懒言",
+      "freq": 58,
+      "pct": 4.0
+    },
+    {
+      "symptom": "低热不退或午后潮热",
+      "freq": 52,
+      "pct": 3.6
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "沙参麦冬汤",
+      "freq": 394,
+      "pct": 27.2
+    },
+    {
+      "formula": "百合固金汤",
+      "freq": 338,
+      "pct": 23.4
+    },
+    {
+      "formula": "清燥救肺汤",
+      "freq": 160,
+      "pct": 11.1
+    },
+    {
+      "formula": "增液汤",
+      "freq": 127,
+      "pct": 8.8
+    },
+    {
+      "formula": "知柏地黄丸",
+      "freq": 122,
+      "pct": 8.4
+    },
+    {
+      "formula": "青蒿鳖甲汤",
+      "freq": 119,
+      "pct": 8.2
+    },
+    {
+      "formula": "麦门冬汤",
+      "freq": 115,
+      "pct": 8.0
+    },
+    {
+      "formula": "清骨散",
+      "freq": 107,
+      "pct": 7.4
+    },
+    {
+      "formula": "竹叶石膏汤",
+      "freq": 89,
+      "pct": 6.2
+    },
+    {
+      "formula": "玉屏风散",
+      "freq": 61,
+      "pct": 4.2
+    },
+    {
+      "formula": "补中益气汤",
+      "freq": 56,
+      "pct": 3.9
+    },
+    {
+      "formula": "大补阴丸",
+      "freq": 50,
+      "pct": 3.5
+    }
+  ],
+  "top_herbs": [
+    {
+      "herb": "麦冬",
+      "freq": 920,
+      "pct": 63.6
+    },
+    {
+      "herb": "生地黄",
+      "freq": 628,
+      "pct": 43.4
+    },
+    {
+      "herb": "玄参",
+      "freq": 490,
+      "pct": 33.9
+    },
+    {
+      "herb": "知母",
+      "freq": 477,
+      "pct": 33.0
+    },
+    {
+      "herb": "甘草",
+      "freq": 401,
+      "pct": 27.7
+    },
+    {
+      "herb": "百合",
+      "freq": 371,
+      "pct": 25.7
+    },
+    {
+      "herb": "黄芩",
+      "freq": 282,
+      "pct": 19.5
+    },
+    {
+      "herb": "白术",
+      "freq": 279,
+      "pct": 19.3
+    },
+    {
+      "herb": "黄芪",
+      "freq": 276,
+      "pct": 19.1
+    },
+    {
+      "herb": "白芍",
+      "freq": 269,
+      "pct": 18.6
+    },
+    {
+      "herb": "玉竹",
+      "freq": 267,
+      "pct": 18.5
+    },
+    {
+      "herb": "茯苓",
+      "freq": 253,
+      "pct": 17.5
+    },
+    {
+      "herb": "地骨皮",
+      "freq": 250,
+      "pct": 17.3
+    },
+    {
+      "herb": "沙参",
+      "freq": 249,
+      "pct": 17.2
+    },
+    {
+      "herb": "陈皮",
+      "freq": 233,
+      "pct": 16.1
+    }
+  ],
+  "top_transmission_targets": [
+    {
+      "target_syndrome": "气阴两虚证",
+      "freq": 1446,
+      "pct": 100.0
+    },
+    {
+      "target_syndrome": "阴阳两虚证",
+      "freq": 210,
+      "pct": 14.5
+    },
+    {
+      "target_syndrome": "痰热壅肺证",
+      "freq": 159,
+      "pct": 11.0
+    },
+    {
+      "target_syndrome": "肺肾阴虚证",
+      "freq": 151,
+      "pct": 10.4
+    },
+    {
+      "target_syndrome": "阴虚火旺证",
+      "freq": 129,
+      "pct": 8.9
+    },
+    {
+      "target_syndrome": "心肾不交证",
+      "freq": 114,
+      "pct": 7.9
+    },
+    {
+      "target_syndrome": "肺胃阴虚证",
+      "freq": 106,
+      "pct": 7.3
+    },
+    {
+      "target_syndrome": "阴虚动风证",
+      "freq": 93,
+      "pct": 6.4
+    },
+    {
+      "target_syndrome": "脾肾阳虚证",
+      "freq": 89,
+      "pct": 6.2
+    },
+    {
+      "target_syndrome": "肺脾气虚证",
+      "freq": 82,
+      "pct": 5.7
+    }
+  ],
+  "top_confounding_syndromes": [
+    {
+      "syndrome": "痰热壅肺证",
+      "freq": 267,
+      "pct": 18.5
+    },
+    {
+      "syndrome": "气阴两虚证",
+      "freq": 199,
+      "pct": 13.8
+    },
+    {
+      "syndrome": "肝火犯肺证",
+      "freq": 193,
+      "pct": 13.3
+    },
+    {
+      "syndrome": "风热犯肺证",
+      "freq": 157,
+      "pct": 10.9
+    },
+    {
+      "syndrome": "肺气虚证",
+      "freq": 101,
+      "pct": 7.0
+    },
+    {
+      "syndrome": "肝火犯肺证（木火刑金）",
+      "freq": 95,
+      "pct": 6.6
+    },
+    {
+      "syndrome": "肺阴虚证",
+      "freq": 86,
+      "pct": 5.9
+    },
+    {
+      "syndrome": "痰湿蕴肺证",
+      "freq": 86,
+      "pct": 5.9
+    }
+  ],
+  "top_acupoints": [
+    {
+      "acupoint": "肺俞",
+      "freq": 1120,
+      "pct": 77.5
+    },
+    {
+      "acupoint": "足三里",
+      "freq": 1000,
+      "pct": 69.2
+    },
+    {
+      "acupoint": "涌泉",
+      "freq": 842,
+      "pct": 58.2
+    },
+    {
+      "acupoint": "三阴交",
+      "freq": 736,
+      "pct": 50.9
+    },
+    {
+      "acupoint": "太溪",
+      "freq": 647,
+      "pct": 44.7
+    },
+    {
+      "acupoint": "脾俞",
+      "freq": 602,
+      "pct": 41.6
+    },
+    {
+      "acupoint": "膻中",
+      "freq": 501,
+      "pct": 34.6
+    },
+    {
+      "acupoint": "大椎",
+      "freq": 485,
+      "pct": 33.5
+    },
+    {
+      "acupoint": "肾俞",
+      "freq": 460,
+      "pct": 31.8
+    },
+    {
+      "acupoint": "中脘",
+      "freq": 413,
+      "pct": 28.6
+    }
+  ]
+}

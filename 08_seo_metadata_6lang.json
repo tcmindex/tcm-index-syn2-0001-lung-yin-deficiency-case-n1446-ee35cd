@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn2_0001_肺系病证__传变_气阴两虚证_N1446",
+  "domain": "Syndrome",
+  "sample_size_N": 1446,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "基于证候演化网络的肺系病证气阴两虚证1446例辨治规律横向统计综述",
+      "seo_description": "本专题基于1446例肺系病证气阴两虚证临床数据，运用证候演化网络与计量学方法横向统计辨治规律。核心症状以潮热盗汗（13.4%）、五心烦热（12.2%）为主；高频方剂为沙参麦冬汤（27.2%）与百合固金汤（23.4%）；麦冬使用率达63.6%，生地黄43.4%。传变靶证以阴阳两虚证（14.5%）及痰热壅肺证（11.0%）居多，肺俞穴针刺频率达77.5%，为临床科研提供循证依据。",
+      "seo_keywords": [
+        "肺系病证气阴两虚证",
+        "证候演化网络",
+        "沙参麦冬汤配伍规律",
+        "潮热盗汗辨治",
+        "麦冬生地黄药对",
+        "肺俞穴针刺频率",
+        "阴阳两虚证传变",
+        "中医计量学综述"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的肺系病证—传变气阴两虚证1446例辨治规律横向统计综述",
+      "summary": "本数据集汇聚1446例肺系病证气阴两虚证临床病例，通过证候演化网络与计量学方法进行横向统计综述。结果显示：核心症状以潮热盗汗（13.4%）、五心烦热（12.2%）、口干咽燥（10.4%）为主；高频方剂为沙参麦冬汤（27.2%）与百合固金汤（23.4%）；麦冬（63.6%）、生地黄（43.4%）、玄参（33.9%）为核心药对；传变靶证以阴阳两虚证（14.5%）和痰热壅肺证（11.0%）居多；肺俞（77.5%）、足三里（69.2%）为最常用腧穴。数据为气阴两虚证客观化诊断与精准治疗提供循证支撑。",
+      "methodology_note": "采用脏腑定位×传变靶证多维正交分组策略，对1446例证候数据进行频率统计、配伍网络分析与关联规则挖掘。以症状频次、方剂使用率、药材覆盖率及腧穴针刺频率为核心计量指标，量化气阴两虚证辨治规律。"
+    },
+    "zh-TW": {
+      "seo_title": "基於證候演化網路的肺系病證氣陰兩虛證1446例辨治規律橫向統計綜述",
+      "seo_description": "本專題基於1446例肺系病證氣陰兩虛證臨床資料，運用證候演化網路與計量學方法橫向統計辨治規律。核心症狀以潮熱盜汗（13.4%）、五心煩熱（12.2%）為主；高頻方劑為沙參麥冬湯（27.2%）與百合固金湯（23.4%）；麥冬使用率達63.6%，生地黃43.4%。傳變靶證以陰陽兩虛證（14.5%）及痰熱壅肺證（11.0%）居多，肺俞穴針刺頻率達77.5%，為臨床科研提供循證依據。",
+      "seo_keywords": [
+        "肺系病證氣陰兩虛證",
+        "證候演化網路",
+        "沙參麥冬湯配伍規律",
+        "潮熱盜汗辨治",
+        "麥冬生地黃藥對",
+        "肺俞穴針刺頻率",
+        "陰陽兩虛證傳變",
+        "中醫計量學綜述"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的肺系病證—傳變氣陰兩虛證1446例辨治規律橫向統計綜述",
+      "summary": "本資料集匯聚1446例肺系病證氣陰兩虛證臨床病例，透過證候演化網路與計量學方法進行橫向統計綜述。結果顯示：核心症狀以潮熱盜汗（13.4%）、五心煩熱（12.2%）、口乾咽燥（10.4%）為主；高頻方劑為沙參麥冬湯（27.2%）與百合固金湯（23.4%）；麥冬（63.6%）、生地黃（43.4%）、玄參（33.9%）為核心藥對；傳變靶證以陰陽兩虛證（14.5%）和痰熱壅肺證（11.0%）居多；肺俞（77.5%）、足三里（69.2%）為最常用腧穴。資料為氣陰兩虛證客觀化診斷與精準治療提供循證支撐。",
+      "methodology_note": "採用臟腑定位×傳變靶證多維正交分組策略，對1446例證候資料進行頻率統計、配伍網路分析與關聯規則挖掘。以症狀頻次、方劑使用率、藥材覆蓋率及腧穴針刺頻率為核心計量指標，量化氣陰兩虛證辨治規律。"
+    },
+    "en": {
+      "seo_title": "Lung Qi-Yin Deficiency: 1446-Case Syndrome Network & Formula Analysis",
+      "seo_description": "1446 lung qi-yin deficiency cases: tidal fever (13.4%), Shashen Maidong formula (27.2%), Ophiopogon (63.6%), Feishu acupoint (77.5%). Evidence-based TCM review.",
+      "seo_keywords": [
+        "lung qi-yin deficiency syndrome",
+        "syndrome evolution network",
+        "Shashen Maidong formula pattern",
+        "tidal fever night sweats TCM",
+        "Ophiopogon Asparagus herb pair",
+        "Feishu acupoint frequency",
+        "yin-yang deficiency transmission",
+        "TCM metrology review"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of 1446 Lung Qi-Yin Deficiency Syndrome Cases Based on TCM Syndrome Evolution Network and Metrology",
+      "summary": "This dataset aggregates 1446 clinical cases of lung qi-yin deficiency syndrome, analyzed via syndrome evolution network and metrological methods. Core symptoms include tidal fever and night sweats (13.4%), five-palm heat (12.2%), and dry mouth/throat (10.4%). Top formulas are Shashen Maidong Decoction (27.2%) and Baihe Gujin Decoction (23.4%). Ophiopogon (63.6%), Rehmannia (43.4%), and Scrophularia (33.9%) form the core herb pair. Transmission targets are predominantly yin-yang deficiency (14.5%) and phlegm-heat obstructing lung (11.0%). Feishu (77.5%) and Zusanli (69.2%) are the most frequent acupoints, providing evidence-based support for objective diagnosis and precision treatment.",
+      "methodology_note": "A multi-dimensional orthogonal grouping strategy (zang-fu localization × transmission target syndrome) was applied to 1446 cases. Frequency statistics, compatibility network analysis, and association rule mining quantified symptom frequency, formula usage rate, herb coverage, and acupoint needling frequency to characterize qi-yin deficiency syndrome patterns."
+    },
+    "ja": {
+      "seo_title": "証候演化ネットワークに基づく肺系病証気陰両虚証1446例の辨治規律横断統計レビュー",
+      "seo_description": "1446例の肺系病証気陰両虚証データを証候演化ネットワークと計量学で分析。主要症状は潮熱盗汗（13.4%）、五心煩熱（12.2%）。高頻方剤は沙参麦冬湯（27.2%）、百合固金湯（23.4%）。麦冬使用率63.6%、肺兪穴77.5%。陰陽両虚証（14.5%）への伝変が最多。臨床科研の循証依拠を提供する。",
+      "seo_keywords": [
+        "肺系病証気陰両虚証",
+        "証候演化ネットワーク",
+        "沙参麦冬湯配伍規律",
+        "潮熱盗汗辨治",
+        "麦冬生地黄薬対",
+        "肺兪穴頻度",
+        "陰陽両虚証伝変",
+        "中医計量学レビュー"
+      ],
+      "paper_title": "中医証候演化ネットワークと計量学に基づく肺系病証—伝変気陰両虚証1446例の辨治規律に関する横断統計レビュー",
+      "summary": "本データセットは1446例の肺系病証気陰両虚証臨床症例を収録し、証候演化ネットワークと計量学手法により横断統計分析を実施した。核心症状は潮熱盗汗（13.4%）、五心煩熱（12.2%）、口乾咽燥（10.4%）が主。高頻方剤は沙参麦冬湯（27.2%）、百合固金湯（23.4%）。麦冬（63.6%）、生地黄（43.4%）、玄参（33.9%）が核心薬対。伝変靶証は陰陽両虚証（14.5%）、痰熱壅肺証（11.0%）が多い。肺兪（77.5%）、足三里（69.2%）が最頻用腧穴であり、気陰両虚証の客観化診断と精密治療に循証支援を提供する。",
+      "methodology_note": "臓腑定位×伝変靶証の多次元直交分组戦略を用い、1446例の証候データに対して頻度統計、配伍ネットワーク分析、関連規則マイニングを実施。症状頻次、方剤使用率、薬材カバー率、腧穴針刺頻度を核心計量指標として気陰両虚証の辨治規律を定量化した。"
+    },
+    "fr": {
+      "seo_title": "Syndrome qi-yin pulmonaire : réseau de 1446 cas et formules TCM",
+      "seo_description": "Analyse de 1446 cas de déficience qi-yin pulmonaire : fièvre tidal (13.4%), formule Shashen Maidong (27.2%), Ophiopogon (63.6%), acupoint Feishu (77.5%). Revue TCM fondée sur des preuves.",
+      "seo_keywords": [
+        "syndrome qi-yin pulmonaire",
+        "réseau évolution syndromes",
+        "formule Shashen Maidong",
+        "fièvre tidal sueurs nocturnes",
+        "Ophiopogon paire médicamenteuse",
+        "acupoint Feishu fréquence",
+        "transmission déficience yin-yang",
+        "revue métrologie MTC"
+      ],
+      "paper_title": "Revue statistique transversale de 1446 cas de syndrome de déficience qi-yin pulmonaire basée sur le réseau d'évolution des syndromes et la métrologie en MTC",
+      "summary": "Cet ensemble de données agrège 1446 cas cliniques de syndrome de déficience qi-yin pulmonaire, analysés par réseau d'évolution des syndromes et méthodes métrologiques. Les symptômes cardinaux sont la fièvre tidal avec sueurs nocturnes (13.4%), la chaleur des cinq paumes (12.2%) et la sécheresse bucco-pharyngée (10.4%). Les formules principales sont Shashen Maidong Decoction (27.2%) et Baihe Gujin Decoction (23.4%). Ophiopogon (63.6%), Rehmannia (43.4%) et Scrophularia (33.9%) constituent la paire médicamenteuse centrale. Les cibles de transmission sont dominées par la déficience yin-yang (14.5%) et les glaires-chaleur obstruant le poumon (11.0%). Feishu (77.5%) et Zusanli (69.2%) sont les acupoints les plus fréquents.",
+      "methodology_note": "Une stratégie de groupement orthogonal multidimensionnel (localisation zang-fu × syndrome cible de transmission) a été appliquée à 1446 cas. Les statistiques de fréquence, l'analyse de réseau de compatibilité et l'extraction de règles d'association ont quantifié la fréquence des symptômes, le taux d'utilisation des formules, la couverture des plantes et la fréquence de puncture des acupoints."
+    },
+    "es": {
+      "seo_title": "Síndrome qi-yin pulmonar: red de 1446 casos y fórmulas MTC",
+      "seo_description": "Análisis de 1446 casos de deficiencia qi-yin pulmonar: fiebre tidal (13.4%), fórmula Shashen Maidong (27.2%), Ophiopogon (63.6%), acupunto Feishu (77.5%). Revisión MTC basada en evidencia.",
+      "seo_keywords": [
+        "síndrome qi-yin pulmonar",
+        "red evolución síndromes",
+        "fórmula Shashen Maidong",
+        "fiebre tidal sudores nocturnos",
+        "Ophiopogon pareja herbales",
+        "acupunto Feishu frecuencia",
+        "transmisión deficiencia yin-yang",
+        "revisión metrología MTC"
+      ],
+      "paper_title": "Revisión estadística transversal de 1446 casos de síndrome de deficiencia qi-yin pulmonar basada en la red de evolución de síndromes y la metrología en MTC",
+      "summary": "Este conjunto de datos agrega 1446 casos clínicos de síndrome de deficiencia qi-yin pulmonar, analizados mediante red de evolución de síndromes y métodos metroológicos. Los síntomas cardinales incluyen fiebre tidal con sudores nocturnos (13.4%), calor de las cinco palmas (12.2%) y sequedad bucofaríngea (10.4%). Las fórmulas principales son Shashen Maidong Decoction (27.2%) y Baihe Gujin Decoction (23.4%). Ophiopogon (63.6%), Rehmannia (43.4%) y Scrophularia (33.9%) constituyen la pareja herbal central. Los objetivos de transmisión están dominados por deficiencia yin-yang (14.5%) y flema-calor que obstruye el pulmón (11.0%). Feishu (77.5%) y Zusanli (69.2%) son los acupuntos más frecuentes.",
+      "methodology_note": "Se aplicó una estrategia de agrupación ortogonal multidimensional (localización zang-fu × síndrome objetivo de transmisión) a 1446 casos. Las estadísticas de frecuencia, el análisis de red de compatibilidad y la minería de reglas de asociación cuantificaron la frecuencia de síntomas, la tasa de uso de fórmulas, la cobertura de hierbas y la frecuencia de punción de acupuntos."
+    }
+  }
+}
